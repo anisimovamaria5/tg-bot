@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Project specific
+.env
+yandex_token.json
+*.db
+*.log
+config.py 
+credentials.json
+token.json
+*.json
+google_token.pickle
